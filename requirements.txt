@@ -1,0 +1,5 @@
+pypdf>=5.0,<7
+pydantic>=2.7,<3
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+pytest>=8.0,<10
